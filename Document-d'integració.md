@@ -1,4 +1,5 @@
-* Document d'integració: [DI - Via Oberta - DGT.pdf](https://github.com/user-attachments/files/18075017/DI.-.Via.Oberta.-.DGT.pdf)
+* Document d'integració: [DI - Via Oberta - DGT.pdf](https://github.com/user-attachments/files/18346581/DI.-.Via.Oberta.-.DGT.pdf)
 
-* Schemes: [Via Oberta - DGT - schemes.zip](https://github.com/user-attachments/files/18075018/Via.Oberta.-.DGT.-.schemes.zip)
+* Schemes: [Via Oberta - DGT - schemes.zip](https://github.com/user-attachments/files/18346584/Via.Oberta.-.DGT.-.schemes.zip)
+
 
